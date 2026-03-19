@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build OpenGL GLFW",
+            "type": "shell",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-g",
+                "-std=c++17",
+                "-I${workspaceFolder}/include",
+                "-I${workspaceFolder}/src",
+                "-L${workspaceFolder}/lib",
+
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/Loader.cpp",
+                "${workspaceFolder}/src/PixelRenderer.cpp",
+                "${workspaceFolder}/src/GLRenderer.cpp",
+                "${workspaceFolder}/src/shader.cpp",
+                "${workspaceFolder}/src/glad.c",
+
+                "-lglfw3dll",
+                "-lopengl32",
+                "-lgdi32",
+                "-lglu32",
+
+                "-o",
+                "${workspaceFolder}/main.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
