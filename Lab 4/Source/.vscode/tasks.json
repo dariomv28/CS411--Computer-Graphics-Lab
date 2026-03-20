@@ -8,10 +8,15 @@
             "args": [
                 "-g",
                 "-I${workspaceFolder}/include",
+
                 "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/PolygonShape.cpp",
+                "${workspaceFolder}/src/DrawingApp.cpp",
+
                 "-lfreeglut",
                 "-lglu32",
                 "-lopengl32",
+
                 "-o",
                 "${workspaceFolder}/main.exe"
             ],
